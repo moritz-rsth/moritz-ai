@@ -43,6 +43,13 @@ Network: the scripts send nothing anywhere. The finished deck links the Geist fo
 Fonts (`fonts.googleapis.com`), so a browser that opens it fetches that stylesheet and falls back to
 system fonts offline. No analytics, no telemetry, no data about you leaves your machine.
 
+## Third-party code and assets
+
+`export-pdf.sh` and `extract-pptx.py` in the slides skill derive from the `frontend-slides` skill of
+[Everything Claude Code](https://github.com/affaan-m/ECC) by Affaan Mustafa, MIT License. KaTeX
+(MIT) and the Geist fonts (SIL Open Font License) are not bundled; the deck loads Geist from Google
+Fonts and `math.mjs` uses the `katex` package you install. The showcase images are my own decks.
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
