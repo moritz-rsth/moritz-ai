@@ -2,6 +2,8 @@
 
 Turns a topic, a paper or your notes into a clean presentation, built as one self-contained HTML file. Bright Geist type, one accent color, very little text per slide.
 
+Based on [frontend-slides](https://github.com/zarazhangrui/frontend-slides) by Zara Zhang, MIT License, heavily modified.
+
 ## How it works
 
 1. **Interview first.** Claude asks about your audience, your main points, the hook and the slide headings, and builds nothing until you agree.
