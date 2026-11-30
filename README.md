@@ -1,4 +1,4 @@
-# moritz-skills
+# moritz-ai
 
 Public [Claude Code](https://claude.com/claude-code) skills by Moritz Rosenthal. Browse them with
 their files at [moritzrosenthal.com/tools/skills](https://www.moritzrosenthal.com/tools/skills/).
@@ -6,19 +6,20 @@ their files at [moritzrosenthal.com/tools/skills](https://www.moritzrosenthal.co
 ## Install
 
 ```
-/plugin marketplace add moritz-rsth/moritz-skills
-/plugin install slides@moritz-skills
+/plugin marketplace add moritz-rsth/moritz-ai
+/plugin install moritz-skills@moritz-ai
 ```
 
-Update later with `/plugin marketplace update moritz-skills`.
+This installs the plugin `moritz-skills`, which bundles all skills below. Update later with
+`/plugin marketplace update moritz-ai`.
 
-Other agents: copy `plugins/<name>/skills/<name>/` into the agent's skills folder.
+Other agents: copy `plugins/moritz-skills/skills/<skill>/` into the agent's skills folder.
 
 ## Skills
 
 | Skill | What it does |
 |---|---|
-| [`slides`](https://www.moritzrosenthal.com/tools/skills/slides/) | Self-contained HTML decks in the house style: bright Geist design, section pills, page numbers, content agreed in a mandatory interview, minimal on-slide text, KaTeX formulas, SVG diagrams and numbered sources |
+| [`slides`](https://www.moritzrosenthal.com/tools/skills/slides/) | Use when the user asks for a deck, presentation, slides, a seminar or paper talk, or a results review in the house style (bright Geist, section pills, page numbers) or invokes /slides — including talks with formulas (LaTeX/KaTeX), architecture or pipeline diagrams, and numbered sources. Always starts with a mandatory interview of the user (audience, main points, hook, slide headings) before any plan or HTML exists, and keeps on-slide text to a minimum: 1–3-word headings, no subheadings or index labels, large type. |
 
 ## About this repo
 

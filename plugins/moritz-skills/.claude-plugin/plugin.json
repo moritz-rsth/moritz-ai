@@ -1,0 +1,15 @@
+{
+  "name": "moritz-skills",
+  "description": "Moritz Rosenthal's public Claude Code skills: slides",
+  "version": "1.0.0",
+  "author": {
+    "name": "Moritz Rosenthal"
+  },
+  "homepage": "https://www.moritzrosenthal.com/tools/skills/",
+  "repository": "https://github.com/moritz-rsth/moritz-ai",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "slides"
+  ]
+}

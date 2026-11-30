@@ -1,20 +1,20 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "moritz-skills",
+  "name": "moritz-ai",
   "description": "Moritz Rosenthal's public Claude Code skills",
   "owner": {
     "name": "Moritz Rosenthal"
   },
   "plugins": [
     {
-      "name": "slides",
-      "description": "Self-contained HTML decks in the house style: bright Geist design, section pills, page numbers, content agreed in a mandatory interview, minimal on-slide text, KaTeX formulas, SVG diagrams and numbered sources",
+      "name": "moritz-skills",
+      "description": "Moritz Rosenthal's public Claude Code skills: slides",
       "author": {
         "name": "Moritz Rosenthal"
       },
-      "category": "design",
-      "source": "./plugins/slides",
-      "homepage": "https://www.moritzrosenthal.com/tools/skills/slides/"
+      "category": "productivity",
+      "source": "./plugins/moritz-skills",
+      "homepage": "https://www.moritzrosenthal.com/tools/skills/"
     }
   ]
 }
