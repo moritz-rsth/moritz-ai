@@ -1,0 +1,17 @@
+{
+  "skill_name": "slides",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Make me a short deck section for my seminar talk 'S1-T2: Attention variants' (TUM, Open Generative AI Systems seminar). The interview is already done; treat these as the user's answered rounds 1-3 and approved heading overview, and go straight to plan + build.\n\nRound 1 audience: ~7 people online, Bachelor/Master CS students + professor; they know matrix multiplication and the basic Transformer from the previous talk, not KV-cache sizing or GQA. 8 minutes for this section, live, Q&A after. Intention: everyone can compute the KV-cache size of a model and sees why GQA shrinks it.\n\nRound 2 main points: 1. Attention = softmax(QK^T/sqrt(d_k))V, each head has its own K,V. 2. The KV cache grows with layers x KV-heads x head-dim x tokens. 3. GQA shares K,V across groups of query heads -> cache shrinks by the group size. Hook: room reference - 'Why does a 128k context need 16 GB just for the cache?'\n\nRound 3 approved headings:\n1. Hook        \"Why 16 GB for the cache?\" (statement)\n2. Attention   Attention · Many heads\n3. Cache       KV cache · Cache size\n4. GQA         Grouped queries · 4x smaller\n5. Close       Recap\nBackup         Sources\n\nFacts to use: Llama 3 8B: 32 layers, 32 query heads, 8 KV heads, head dim 128, bf16 (2 bytes). Per token KV = 2 x 32 x 8 x 128 x 2 B = 128 KiB; with 32 KV heads (MHA) it would be 512 KiB. 128k tokens x 128 KiB = 16 GiB. Sources: Vaswani et al. 2017 Attention Is All You Need (arxiv 1706.03762); Ainslie et al. 2023 GQA (arxiv 2305.13245); Llama 3 Herd of Models (arxiv 2407.21783).",
+      "expected_output": "A built single-file HTML deck (plus plan.md) with KaTeX-rendered formulas (attention, KV-cache size), at least one drawn SVG diagram (MHA vs GQA head sharing or the cache), 1-3 word headings, no subheadings/eyebrows/index numbers, [n] refs and a Sources slide.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "I need a results-review deck for my team (5 engineers, 15 min, live in a meeting room on a projector) about our new video cut-detection pipeline. The interview is already done - treat this as the answered rounds 1-3 and approved heading overview and go build.\n\nAudience: engineers who built the old pipeline, skeptical that the new one is worth switching. Intention: they approve switching to the new pipeline for the next batch.\nMain points: 1. New pipeline: frames -> embeddings -> similarity -> threshold -> cuts. 2. It catches 41 of 44 dissolves (old: 12 of 44) at the same hard-cut recall (142/142). 3. Cost: 2.1 s per minute of video vs 0.4 s - acceptable for batch.\nHook: grabber - '32 dissolves missed last batch'.\n\nApproved headings:\n1. Hook      \"32 dissolves missed\" (statement)\n2. Pipeline  Pipeline · Similarity\n3. Results   Dissolves caught · Hard cuts · Cost\n4. Decision  Switch now?\n5. Close     Recap\n\nThe similarity slide should show the cosine-similarity formula sim(a,b) = a.b/(|a||b|) and that a cut is declared when sim drops below tau = 0.82. Pipeline slide should be a drawn diagram with the threshold step accented. Numbers come from runs/2026-10-12/report.json (you can treat the numbers above as read from it).",
+      "expected_output": "A built single-file HTML deck (plus plan.md) with a drawn pipeline SVG diagram (threshold accented), KaTeX cosine formula, bars/stats for results, question box for the decision, large type, 1-3 word headings, no eyebrows/step numbers/small notes.",
+      "files": []
+    }
+  ]
+}

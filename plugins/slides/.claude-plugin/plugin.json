@@ -1,0 +1,10 @@
+{
+  "name": "slides",
+  "description": "Self-contained HTML decks in the house style: bright Geist design, section pills, page numbers, content agreed in a mandatory interview, minimal on-slide text, KaTeX formulas, SVG diagrams and numbered sources",
+  "version": "0.4.1",
+  "author": { "name": "Moritz Rosenthal" },
+  "homepage": "https://github.com/moritz-rsth/moritz-skills/tree/main/plugins/slides",
+  "repository": "https://github.com/moritz-rsth/moritz-skills",
+  "license": "MIT",
+  "keywords": ["skills", "slides", "presentation", "html", "deck"]
+}
