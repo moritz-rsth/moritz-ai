@@ -4,10 +4,10 @@
     "name": "Moritz Rosenthal"
   },
   "license": "MIT",
-  "version": "1.0.11",
+  "version": "1.0.12",
   "displayName": "Moritz's skills",
   "description": "Moritz Rosenthal's public Claude Code skills: slides",
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "homepage": "https://www.moritzrosenthal.com/tools/skills/",
   "documentationUrl": "https://www.moritzrosenthal.com/tools/skills/",
   "supportUrl": "https://github.com/moritz-rsth/moritz-ai/issues",
