@@ -4,7 +4,7 @@
     "name": "Moritz Rosenthal"
   },
   "license": "MIT",
-  "version": "1.1.29",
+  "version": "1.1.30",
   "displayName": "Moritz's skills",
   "description": "Moritz Rosenthal's public Claude Code skills: slides",
   "icon": "./.claude-plugin/icon.png",
